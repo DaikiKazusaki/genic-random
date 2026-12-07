@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GENIC RANDOM | app-pooo</title>
+
+  <meta name="description" content="今日のGENICはどの曲？ GENICの公式MV・ライブ映像にランダムで飛べる非公式ファンメイドツール。">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GENIC RANDOM">
+  <meta property="og:description" content="今日のGENICはどの曲？ ランダムでGENICの公式動画を楽しもう！">
+  <meta property="og:url" content="https://app-pooo.github.io/genic-random/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+      background: #fafafa;
+      color: #333;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 32px;
+      letter-spacing: 4px;
+    }
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .dots span {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      animation: bounce 1s infinite alternate;
+    }
+
+    .dots span:nth-child(1) { background: #ef4444; }
+    .dots span:nth-child(2) { background: #f97316; animation-delay: .1s; }
+    .dots span:nth-child(3) { background: #eab308; animation-delay: .2s; }
+    .dots span:nth-child(4) { background: #22c55e; animation-delay: .3s; }
+    .dots span:nth-child(5) { background: #38bdf8; animation-delay: .4s; }
+    .dots span:nth-child(6) { background: #a855f7; animation-delay: .5s; }
+    .dots span:nth-child(7) { background: #ec4899; animation-delay: .6s; }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-12px); }
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 11px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+    <h1>GENIC RANDOM</h1>
+
+    <div class="dots">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <p id="message">今日のGENICは、どの曲？</p>
+
+    <footer>
+      Unofficial Fan-made Project<br>
+      Created by app-pooo
+    </footer>
+  </main>
+
+  <script>
+    async function randomVideo() {
+      try {
+        const response = await fetch('./videos.json', {
+          cache: 'no-cache'
+        });
+
+        if (!response.ok) {
+          throw new Error('Video list not found');
+        }
+
+        const videos = await response.json();
+
+        if (!Array.isArray(videos) || videos.length === 0) {
+          throw new Error('No videos');
+        }
+
+        const video = videos[
+          Math.floor(Math.random() * videos.length)
+        ];
+
+        window.location.replace(
+          'https://www.youtube.com/watch?v=' +
+          encodeURIComponent(video.id)
+        );
+
+      } catch (error) {
+        document.getElementById('message').textContent =
+          '動画を読み込めませんでした。時間をおいて再度お試しください。';
+        console.error(error);
+      }
+    }
+
+    randomVideo();
+  </script>
+
+</body>
+</html>
