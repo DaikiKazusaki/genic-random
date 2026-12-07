@@ -1,11 +1,114 @@
-
-[
-  {"id":"o1p7Lggv9Nk","title":"君を好きな理由","type":"Mood Video"},
-  {"id":"TjESf_d7Z2I","title":"水のようになれたら","type":"MV"},
-  {"id":"vNZAa39GLCI","title":"アンストッパブル","type":"Dance Practice"},
-  {"id":"bmqQ0bQfKFk","title":"ぎゅっと","type":"MV"},
-  {"id":"dCaOlViGLkQ","title":"IT'S SHOWTIME","type":"MV"},
-  {"id":"JWIHbVbzrAI","title":"LifE!!","type":"MV"},
-  {"id":"7bD2cHqLgGc","title":"LifE!!","type":"Dance Performance"},
-  {"id":"T2RjADDRFAY","title":"New Game!!","type":"Dance Performance"}
+    "type": "Anime Theme"
+  },
+  {
+    "id": "1Th9Omn3bd0",
+    "title": "GENIC / lol-エルオーエル- DANCE COVER",
+    "type": "Dance Cover"
+  },
+  {
+    "id": "tCexBEiB4Zs",
+    "title": "GENIC / 来たる春（Lyric Video）",
+    "type": "Lyric Video"
+  },
+  {
+    "id": "aTJHMIBPUBY",
+    "title": "Love Song (Da-iCE) covered by 増子敦貴 & 西澤呈 from GENIC",
+    "type": "Cover"
+  },
+  {
+    "id": "YnCvCBgLf28",
+    "title": "GENIC / BURNIN' BURNIN' from 2021.3.3発売 DVD&Blu-ray「結成1周年記念LIVE -Celebration-」",
+    "type": "Live"
+  },
+  {
+    "id": "7eK3NCWR3JI",
+    "title": "GENIC / FUTURES (Dance Video)",
+    "type": "Dance Performance"
+  },
+  {
+    "id": "I2liyDxdg4U",
+    "title": "GENIC / FUTURES (Music Video)",
+    "type": "MV"
+  },
+  {
+    "id": "e_QGWvuiWps",
+    "title": "GENIC / Da-iCE DANCE COVER",
+    "type": "Dance Cover"
+  },
+  {
+    "id": "J0A84pU8RJs",
+    "title": "GENIC / MOONLIGHT (Official Dance Practice)",
+    "type": "Dance Practice"
+  },
+  {
+    "id": "3hXgloOtRNI",
+    "title": "GENIC / BURNIN' BURNIN' (Official Dance Practice)",
+    "type": "Dance Practice"
+  },
+  {
+    "id": "kzDONBRnIqE",
+    "title": "Time goes by (covered by 金谷鞠杏&宇井優良梨 from GENIC)",
+    "type": "Cover"
+  },
+  {
+    "id": "e3eG0xsGdyY",
+    "title": "GENIC / 抱きしめたら（Homesession by Ryuki & Joe）",
+    "type": "Session"
+  },
+  {
+    "id": "49Y5uR015tI",
+    "title": "GENIC /READY GO( avex management Special  Live 2020.03.08)",
+    "type": "Live"
+  },
+  {
+    "id": "d3I2sbvKIFg",
+    "title": "a-genic「キラチャレ2019四国地区予選メンバー スタジオLIVE」",
+    "type": "Live"
+  },
+  {
+    "id": "jhXpxrGJSjU",
+    "title": "a-genic「a-nation2019三重公演メンバー スタジオLIVE」",
+    "type": "Live"
+  },
+  {
+    "id": "i_nkmnt_ftc",
+    "title": "a-genic「夏恋」(LIVE 2019.7.10 at NHKホール ホワイエ)",
+    "type": "Live"
+  },
+  {
+    "id": "MqsCtDLgDuo",
+    "title": "a-genic「Ready Go」(LIVE 2019.7.10 at NHKホール ホワイエ)",
+    "type": "Live"
+  },
+  {
+    "id": "qizqPcVYisU",
+    "title": "a-genic「夏恋」(LIVE 2019.6.29 at 福岡サンパレス ホワイエ)",
+    "type": "Live"
+  },
+  {
+    "id": "rGwkKNV-V58",
+    "title": "a-genic「Ready Go」(LIVE 2019.6.29 at 福岡サンパレス ホワイエ)",
+    "type": "Live"
+  },
+  {
+    "id": "_XKAWuoIU-A",
+    "title": "a-genic「夏恋」Dance Practice",
+    "type": "Dance Practice"
+  },
+  {
+    "id": "9JTkVRtOijs",
+    "title": "a-genic「Ready Go」Dance Practice",
+    "type": "Dance Practice"
+  },
+  {
+    "id": "UU4BEaynx9Q",
+    "title": "a-genic「Ready Go」(LIVE 2019.6.9 at 新潟県民会館ホワイエ)",
+    "type": "Live"
+  },
+  {
+    "id": "hS2nliCKOgE",
+    "title": "a-genic「夏恋」(LIVE 2019.6.9 at 新潟県民会館ホワイエ)",
+    "type": "Live"
+  }
 ]
+
